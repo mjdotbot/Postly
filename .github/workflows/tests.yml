@@ -1,0 +1,30 @@
+# Runs every test on each push to GitHub: once on SQLite and once on MySQL.
+name: Tests
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: only-for-tests
+          MYSQL_DATABASE: postly_test
+        ports: ["3306:3306"]
+        options: --health-cmd="mysqladmin ping -h 127.0.0.1 -ponly-for-tests" --health-interval=5s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r backend/requirements.txt
+      - name: Test on SQLite
+        run: python -m pytest --cov --cov-fail-under=90
+      - name: Test on MySQL
+        run: python -m pytest
+        env:
+          TEST_DATABASE_URL: mysql+pymysql://root:only-for-tests@127.0.0.1/postly_test?charset=utf8mb4

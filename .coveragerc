@@ -1,0 +1,3 @@
+[run]
+source = backend, database
+omit = backend/tests/*

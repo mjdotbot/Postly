@@ -1,0 +1,119 @@
+[
+  {
+    "author": "mira",
+    "days_ago": 1,
+    "topic": "Travel",
+    "colour": "carmine",
+    "title": "The slow train is the better train",
+    "body": "The fast train takes two hours. The slow one takes five and stops everywhere. I took the slow one by mistake, and now I book it on purpose.\n\nOn a fast train you travel between two places. On a slow one you travel through all the others. You see who gets on with a bicycle, who gets off with a cake, and which station has a cat that seems to run it.\n\n## How to do it well\n\nSit on the side away from the sun. Bring food you can share, because someone will offer you theirs. Download nothing. The window has enough on it.\n\nPick one stop you've never heard of and get off there. If the next train is an hour away, that's one hour in a town you would never have chosen, and those turn out to be the ones you talk about.",
+    "picture": "pagoda",
+    "comments": {
+      "june": "I did this last spring and got off at a town with one bakery and no phone signal. Best cake of the year.",
+      "theo": "The bit about sharing food is true. Someone once gave me half a mango and their whole life story."
+    }
+  },
+  {
+    "author": "theo",
+    "days_ago": 2,
+    "topic": "Food",
+    "colour": "sepia",
+    "title": "Ten-minute noodles for a bad day",
+    "body": "Some days you need dinner to be easy and still taste like somebody cared. This is that dinner.\n\n## What you need\n\nOne portion of noodles, two spoons of peanut butter, one spoon of soy sauce, a squeeze of lime, a little chilli oil and whatever green thing is left in the fridge.\n\n## What you do\n\nBoil the noodles. While they cook, stir the peanut butter, soy sauce and lime in the bowl you'll eat from. Before you drain the noodles, save half a cup of the cooking water and stir a little of it into the sauce until it runs off the spoon.\n\nAdd the noodles, then the greens, then the chilli oil. Mix until everything shines.\n\nThe cooking water is the trick. It has starch in it, which helps the sauce cling to the noodles instead of sitting at the bottom.",
+    "picture": "cup",
+    "comments": {
+      "mira": "Made this tonight. The cooking water really is the trick."
+    }
+  },
+  {
+    "author": "asha",
+    "days_ago": 3,
+    "topic": "Tech",
+    "colour": "prussian",
+    "title": "What happens when you press Publish",
+    "body": "You press Publish and your post appears. It feels like one step. It's really four, and all of them are over in a blink.\n\n## 1. The website sends a request\n\nThe website packs up your title and text and sends them to an address. The address is /api/posts.\n\n## 2. The API checks it\n\nThe API asks two questions. Who sent this? And is it filled in properly? If you aren't logged in, or the title is missing, the request stops here and you get a message explaining why.\n\n## 3. The database stores it\n\nIf everything is fine, the post goes into a table called posts, on a new row. The row also holds the number of the person who wrote it. That link is called a foreign key.\n\n## 4. An answer comes back\n\nThe API replies with 201, which means created, and the page shows your post.\n\nYou can watch this happen. Open Requests at the bottom of the page and click around.",
+    "picture": "rocket",
+    "comments": {
+      "theo": "So the letter only gets opened if the envelope is filled in properly. Now I get it.",
+      "june": "What happens if two people press it at the same time?",
+      "asha": "Good question, June. Each post gets its own row and its own number, so neither one gets lost."
+    }
+  },
+  {
+    "author": "june",
+    "days_ago": 5,
+    "topic": "Nature",
+    "colour": "green",
+    "title": "I stopped killing my plants",
+    "body": "For years I watered my plants every Sunday, and for years they died. It turns out plants don't know it's Sunday.\n\nNow I push a finger into the soil. If it's dry down to the second knuckle, I water. If not, I leave it alone. That's the whole method, and nothing has died since spring.\n\nMost houseplants suffer more from too much water than too little. Roots need air as well as water, and soggy soil has none to give them.\n\nThe other thing that helped was moving everything closer to the window. A corner that looks bright to us can be very dim for a plant.",
+    "picture": "dahlia",
+    "comments": {
+      "asha": "The finger test saved my fern. Thank you."
+    }
+  },
+  {
+    "author": "mira",
+    "days_ago": 7,
+    "topic": "Life",
+    "colour": "black",
+    "title": "Lessons from the neighbour's cat",
+    "body": "A cat that isn't mine visits every day at four. I've been taking notes.\n\nIt never apologises for wanting a nap. It asks for things clearly and once. If the answer is no, it finds a different window.\n\nIt stretches before it does anything, even if the thing is walking to the other end of the sofa. It gives its full attention to one interesting leaf.\n\nIt also leaves when it's had enough of us, politely and without a speech. I'm still working on that one.",
+    "picture": "cat",
+    "comments": {
+      "june": "Mine isn't mine either."
+    }
+  },
+  {
+    "author": "theo",
+    "days_ago": 9,
+    "topic": "Music",
+    "colour": "violet",
+    "title": "Listen to one album all the way through",
+    "body": "I had forgotten that albums have an order. Someone sat in a room and argued about which song should come fourth.\n\nSo on Friday evenings I pick one album and play it from start to finish. I don't skip, and I don't look at my phone.\n\nThe songs I used to skip are often the ones holding it together. The quiet one in the middle is quiet because of what comes before it.\n\nStart with something under forty minutes. Lie on the floor if you can. The floor helps, and I can't explain why.",
+    "picture": "record"
+  },
+  {
+    "author": "june",
+    "days_ago": 12,
+    "topic": "Life",
+    "colour": "sepia",
+    "title": "Give up on more books",
+    "body": "I used to finish every book I started, as if the author might check. Then I noticed I was avoiding reading altogether, because the book on my table was one I didn't like.\n\nNow I give a book fifty pages. If I'm not curious about page fifty-one, I give it to someone who might be.\n\nI read far more this year than last. Quitting the wrong books made room for the right ones, and a book you give away often finds a better home than your shelf.",
+    "picture": "raccoon"
+  },
+  {
+    "author": "asha",
+    "days_ago": 15,
+    "topic": "Tech",
+    "colour": "prussian",
+    "title": "Explain the bug to your coffee cup",
+    "body": "I spent two hours on a bug yesterday. Then I tried to describe it to my coffee cup and found it halfway through the second sentence.\n\nProgrammers call this rubber duck debugging. You explain your code out loud, line by line, to something that can't answer. A duck is traditional. A cup works.\n\nIt works because reading your own code lets you skip over what you think it does. Saying it out loud makes you look at what it really does. The mistake is usually in the sentence that starts with \"and then it obviously\".",
+    "picture": "cup"
+  },
+  {
+    "author": "mira",
+    "days_ago": 20,
+    "topic": "Travel",
+    "colour": "green",
+    "title": "Pack for the trip you're actually taking",
+    "body": "I used to pack for a person who runs every morning and goes to formal dinners. I am not that person at home, and I don't turn into them on a boat.\n\nNow I lay out everything I want to bring and ask when I last used it. If I can't remember, it stays.\n\nWhat's left fits in one small bag: clothes for three days, soap to wash them, one warm layer, a book and a pen. The pen matters. You'll want it for the form nobody told you about, and so will everyone else in the queue.",
+    "picture": "mountain"
+  },
+  {
+    "author": "june",
+    "days_ago": 24,
+    "topic": "Nature",
+    "colour": "black",
+    "title": "Go outside before you look at a screen",
+    "body": "My rule is small. Before I look at a screen, I go outside for ten minutes. It doesn't need to be a walk. Some days I stand on the step with a cup of tea.\n\nI've learned which bird starts first on my street, and that the sky does something different every single day without an audience.\n\nThe messages are still there when I come back in. They have never once been worse for waiting ten minutes.",
+    "picture": "moon"
+  },
+  {
+    "author": "theo",
+    "days_ago": 30,
+    "topic": "Food",
+    "colour": "carmine",
+    "title": "A better cup of tea in one step",
+    "body": "Take the tea out. That's the step.\n\nIf your tea tastes bitter, it has probably been sitting in the water too long. Black tea wants about three to five minutes. Green tea wants two or three, in water that has cooled for a few minutes after boiling.\n\nSet a timer once and taste the difference. If you want it stronger, use more tea, not more time.",
+    "picture": "dahlia"
+  }
+]

@@ -1,0 +1,12 @@
+The engravings were made for Postly by turning tones into lines. Six started from photos:
+
+pagoda   "china.jpg" by danielbuechele, CC BY 2.0, https://www.flickr.com/photos/danielbuechele/6061409035/ (cropped and redrawn as lines)
+dahlia   "flower.jpg" by vultilion on Flickr, CC BY 2.0, https://www.flickr.com/photos/vultilion/6056698931/ (cropped and redrawn as lines)
+raccoon  sample image from SciPy, public domain
+cat      "Chelsea" by Stefan van der Walt, CC0, sample image from scikit-image
+cup      by Rachel Michetti, CC0, sample image from scikit-image
+rocket   SpaceX launch photo, CC0, sample image from scikit-image
+
+mountain, moon and record were calculated, not photographed.
+
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
