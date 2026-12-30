@@ -2,6 +2,14 @@
 
 A blog with a post office behind it: every post is an envelope with its own engraved stamp and postmark. The backend is built with FastAPI. Sign up with an email, write posts, comment on them, search, and watch every request travel from the website to the database and back.
 
+<div align="center">
+<img src="docs/home.png" width="800" alt="The Postly home page: the newest post as an airmail envelope with a red pagoda stamp and a postmark">
+</div>
+
+| Open a post | Pick a stamp and write | Follow every request |
+|---|---|---|
+| ![A post about ten-minute noodles, on an envelope with a cup stamp](docs/post.png) | ![Writing a post, with nine stamps to pick from](docs/write.png) | ![The Requests panel, showing each step of a request to the API](docs/requests.png) |
+
 ## Run it
 
 You need [Python](https://www.python.org/downloads/) 3.11 or newer. Open this folder in VS Code, then open **Terminal > New Terminal** and run:
@@ -39,6 +47,7 @@ postly/
     connect.py          Opens SQLite or MySQL
     sample_posts.json   11 posts to start with
   .github/workflows/    Runs the tests on GitHub after every push
+  docs/                 The pictures in this README
   EXPLAIN.md            How it all works, in plain words, with likely questions
   start.py              Installs and starts everything
 ```
